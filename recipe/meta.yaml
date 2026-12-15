@@ -1,5 +1,5 @@
 {% set name = "omfit_classes" %}
-{% set version = "3.2026.43.2" %}
+{% set version = "3.2026.50.2" %}
 
 package:
   name: {{ name|lower }}
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name }}-{{ version }}.tar.gz
-  sha256: 6d1a682e32e3e3ece2ab51033fb34f144c151d29c4f496c1039aec49b1c3a870
+  sha256: f6bec9c3fe1493c1ad3ca06118e352dbd63d66bd39b1288e9eac86ddfd753706
 
 build:
   noarch: python
